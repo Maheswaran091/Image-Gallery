@@ -1,0 +1,47 @@
+* {
+    margin: 0%;
+    padding: 0%;
+}
+
+body {
+    font-family: "Italianno", cursive;
+    font-weight: 900;
+    font-style: normal;
+    background: linear-gradient(to left,yellow,orange);
+    
+    
+}
+#gtitle{
+    text-align: center;
+    padding: 10px;
+    color: red; 
+}
+#container{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    
+    
+
+}
+#container div{
+    width: 200px;
+    box-shadow: 5px 5px 10px 5px hwb(0 0% 0% / 0.445);
+    color: brown;
+    margin: 10px;
+    flex-basis: 20%;
+    flex-grow: 1;
+    text-align: center;
+    padding: 10px;
+    border-radius: 15px;
+    
+}
+#container div img{
+    
+    width: 200px;
+    height: 300px;
+    border-radius: 10px;
+    text-align: center;
+}
+
